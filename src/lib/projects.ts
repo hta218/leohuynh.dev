@@ -1,5 +1,5 @@
 /**
- * Projects shown on `/projects`, ported from the legacy `data/projects.ts`.
+ * Projects shown on `/builds`, ported from the legacy `data/projects.ts`.
  * `work` = professional/commercial, `self` = personal/open-source.
  * Image paths resolve against the symlinked `/static` assets.
  */
@@ -13,17 +13,12 @@ export interface ProjectLink {
  * generic icons8 stock image. Must be a subset of HugeIcon's `IconName`.
  */
 export type ProjectIcon =
-  | 'analytics'
-  | 'bell'
   | 'book'
-  | 'code'
-  | 'gallery'
   | 'globe'
   | 'keyboard'
   | 'land-plot'
   | 'puzzle'
   | 'refresh'
-  | 'robot'
   | 'rocket'
   | 'store'
   | 'tag'
@@ -51,7 +46,7 @@ export const PROJECTS: Project[] = [
       'The visual page builder & headless CMS dedicated for Shopify Hydrogen. Weaverse lets you design and ship enterprise-grade storefronts in minutes.',
     imgSrc: '/static/images/weaverse-logo.png',
     url: 'https://www.weaverse.io?ref=leohuynh.dev',
-    builtWith: ['Shopify', 'Hydrogen', 'Remix', 'TailwindCSS', 'OpenAI'],
+    builtWith: ['Shopify', 'Hydrogen', 'React Router', 'TailwindCSS', 'OpenAI'],
     links: [
       { title: 'Website', url: 'https://www.weaverse.io?ref=leohuynh.dev' },
       { title: 'GitHub Org', url: 'https://github.com/Weaverse' },
@@ -73,17 +68,18 @@ export const PROJECTS: Project[] = [
       'A fully-featured Shopify Hydrogen theme crafted to help you launch modern, high-performing headless storefronts in minutes.',
     icon: 'land-plot',
     repo: 'Weaverse/pilot',
-    url: 'https://pilot.weaverse.io/',
-    builtWith: ['Hydrogen', 'Remix', 'TailwindCSS', 'HeadlessUI'],
+    url: 'https://pilot.weaverse.dev',
+    builtWith: ['Hydrogen', 'React Router', 'TailwindCSS', 'Radix UI'],
   },
   {
     type: 'work',
-    title: '.agents',
+    title: 'Forward - Next.js Shopify theme',
     description:
-      'Agents, skills, commands, and rules for AI-powered coding tools — used daily to supercharge development productivity.',
-    icon: 'robot',
-    repo: 'Weaverse/.agents',
-    builtWith: ['Claude', 'Markdown', 'Bash'],
+      'A fresh Next.js storefront theme for Shopify, powered by Weaverse — the Hydrogen toolkit and Weaverse sections running on the Next.js App Router.',
+    icon: 'rocket',
+    repo: 'Weaverse/forward',
+    url: 'https://forward-shopify-hydrogen.vercel.app',
+    builtWith: ['NextJS', 'Hydrogen', 'TailwindCSS', 'Typescript'],
   },
   {
     type: 'work',
@@ -137,33 +133,6 @@ export const PROJECTS: Project[] = [
   },
   {
     type: 'self',
-    title: 'AI Agents Notifier',
-    description:
-      'Send system notifications when your CLI-based AI coding agents request permissions or complete tasks.',
-    icon: 'bell',
-    repo: 'hta218/ai-agents-notifier',
-    builtWith: ['Shell', 'Claude', 'Bash'],
-  },
-  {
-    type: 'self',
-    title: 'Shopify theme starter',
-    description:
-      'A batteries-included starter kit for building a Shopify theme from scratch — Webpack build, TailwindCSS, and the ThemeKit workflow already wired up.',
-    icon: 'code',
-    repo: 'hta218/shopify-theme-starter',
-    builtWith: ['ThemeKit', 'Liquid', 'Webpack', 'TailwindCSS'],
-  },
-  {
-    type: 'self',
-    title: 'Exercism solutions',
-    description:
-      'My solutions to exercises on Exercism — the fantastic learning platform that helps me learn and improve my skills through practice 👨‍💻',
-    icon: 'analytics',
-    repo: 'hta218/exercism-solutions',
-    builtWith: ['Exercism', 'Javascript', 'Bash'],
-  },
-  {
-    type: 'self',
     title: 'Animate loading bar',
     description:
       'A 1kb, dependency-free loading bar — like the ones on Shopify, GitHub, and JSFiddle — that just works out of the box.',
@@ -173,30 +142,12 @@ export const PROJECTS: Project[] = [
   },
   {
     type: 'self',
-    title: 'Shopify KoaJS React boilerplate',
-    description:
-      'A production-ready boilerplate for building embedded Shopify apps — KoaJS backend, React frontend, JWT session auth, and Polaris UI out of the box.',
-    icon: 'code',
-    repo: 'hta218/shopify-koajs-react-boilerplate',
-    builtWith: ['KoaJS', 'JWT', 'MongoDB', 'Polaris'],
-  },
-  {
-    type: 'self',
     title: 'Travel Egypt',
     description:
       'Solve sliding-picture puzzles and meet the gods of Egypt — a Python + Pygame game I later ported to the browser as a React/TypeScript mini-game, playable in this site’s Lab section.',
     icon: 'puzzle',
     repo: 'hta218/Travel_Egypt',
-    builtWith: ['Typescript', 'React', 'Astro'],
-  },
-  {
-    type: 'self',
-    title: 'Infinite Loading Gallery',
-    description:
-      'An infinite-scrolling image gallery that lazily loads photos from Picsum as you scroll, built with React and Semantic UI. 🚿',
-    icon: 'gallery',
-    repo: 'hta218/infinite-gallery',
-    builtWith: ['React', 'SemanticUI', 'Picsum'],
+    builtWith: ['Python', 'Pygame', 'Typescript', 'React'],
   },
   {
     type: 'self',
