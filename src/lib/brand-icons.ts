@@ -35,8 +35,10 @@ import Postcss from '@icons/postcss.svg?raw'
 import Prisma from '@icons/prisma.svg?raw'
 import Pygame from '@icons/pygame.svg?raw'
 import Python from '@icons/python.svg?raw'
+import RadixUI from '@icons/radixui.svg?raw'
 import Railway from '@icons/railway.svg?raw'
 import React from '@icons/react.svg?raw'
+import ReactRouter from '@icons/reactrouter.svg?raw'
 import Remix from '@icons/remix.svg?raw'
 import SemanticUI from '@icons/semanticui.svg?raw'
 import Shopify from '@icons/shopify.svg?raw'
@@ -87,8 +89,10 @@ export const BRAND_ICONS: Record<string, string> = {
   Prisma,
   Pygame,
   Python,
+  'Radix UI': RadixUI,
   Railway,
   React,
+  'React Router': ReactRouter,
   Remix,
   SemanticUI,
   Shopify,
